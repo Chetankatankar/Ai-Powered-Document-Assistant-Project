@@ -1,0 +1,1 @@
+An AI-powered document assistant built with Python, FastAPI, Google Gemini API, and RAG. Upload PDF documents and ask questions to get context-aware answers using embeddings, semantic search, and ChromaDB.
