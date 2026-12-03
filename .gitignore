@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+chroma_db/
+uploads/
+ocr_data/
+.pytest_cache/
+*.log
